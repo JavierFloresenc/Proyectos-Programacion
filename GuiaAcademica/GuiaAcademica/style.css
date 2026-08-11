@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;800&display=swap');
+:root{
+    --color-primario: #013366; 
+    --color-secundario: #71E7B6; 
+    --color-terciario: #FFFFFF; 
+    /*Colores para texto*/
+    --color-texto-oscuro: #333333; 
+    --color-fondo-claro: #F5F7FA
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    font-family: 'lato', sans-serif;  
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+}
+h1{
+    font-size: 2.8rem;
+}
+h2{
+    font-size: 2.5rem;
+}
+h3{
+    font-size: 2.2rem;
+}
+.header-landing{
+    display: flex;
+    justify-content: center;
+    background:var(--color-primario);
+    padding: 0.25rem;
+}
+.header-logo{
+    max-width: 35px;
+    height: 100%;
+    width: 100%;
+}
+
+.section-hero{
+    height: 90vh;
+    background:url(./imagenes/graduacion.jpg) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /*background-color: #013366;
+    background-blend-mode: multiply;*/
+    display: flex;
+    align-items: center;
+}
+.section-wrap-hero{
+    max-width: 600px;
+    color: #fff;
+    padding: 15%;
+    background-color: rgba(1, 51, 102, 0.6);;
+    
+}
+
+.section{
+    margin: 5rem 0;
+}
+.section h2{
+
+    padding: 2rem 0;
+
+}
+/* Estilos para el contenedor principal de los logos */
+.section-wrap-logos {
+    display: flex;
+    justify-content: center; /* Centra todo el bloque de logos en la pantalla */
+    align-items: center; /* Alinea los logos verticalmente por su centro */
+    flex-wrap: nowrap; /* Fuerza a que todos se mantengan en una sola línea */
+    gap: 5rem; /* Crea una separación exacta y uniforme entre cada logo */
+    
+    max-width: 1200px; /* Evita que se estiren demasiado en pantallas gigantes */
+    margin: 0 auto; /* Centra el contenedor mismo */
+    padding: 1.5rem 1rem ; /* Da un respiro arriba y abajo */
+}
+
+/* Estilos individuales para que los logos no se desproporcionen */
+.logo-brand {
+    width: 100%;
+    max-width: 120px; /* Define un tamaño máximo para que no se vean gigantes */
+    height: auto; /* Mantiene la proporción original de cada SVG */
+    object-fit: contain; /* Evita que el logo se deforme */
+}
